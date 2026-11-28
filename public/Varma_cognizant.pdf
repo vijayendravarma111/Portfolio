@@ -1,0 +1,166 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4403 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 44 760 Tm
+(SAMUDRALA VIJAYENDRA VARMA) Tj
+/F1 11 Tf
+1 0 0 1 44 739.5 Tm
+(Computer Science Engineering \(Data Science\) Undergraduate) Tj
+/F1 9 Tf
+1 0 0 1 44 724 Tm
+(Hyderabad, India | +91 6305257047 | vijayendravarma444@gmail.com) Tj
+/F1 9 Tf
+1 0 0 1 44 710.5 Tm
+(GitHub: github.com/vijayendravarma111 | LinkedIn: linkedin.com/in/vijayendravarma100) Tj
+/F2 11 Tf
+1 0 0 1 44 691 Tm
+(ABOUT) Tj
+/F1 9 Tf
+1 0 0 1 44 675.5 Tm
+(Computer Science Engineering undergraduate specializing in Data Science, with hands-on experience in) Tj
+/F1 9 Tf
+1 0 0 1 44 662 Tm
+(Python, SQL, Machine Learning, ETL, and Data Analytics. Experience in data preprocessing, feature) Tj
+/F1 9 Tf
+1 0 0 1 44 648.5 Tm
+(engineering, model development, and building AI-powered applications.) Tj
+/F2 11 Tf
+1 0 0 1 44 629 Tm
+(EDUCATION) Tj
+/F2 9 Tf
+1 0 0 1 44 613.5 Tm
+(B.Tech in Computer Science Engineering \(Data Science\) - Malla Reddy Engineering College) Tj
+/F1 9 Tf
+1 0 0 1 44 600 Tm
+(2023 - 2027 | Hyderabad, India | CGPA: 9.0/10) Tj
+/F2 11 Tf
+1 0 0 1 44 580.5 Tm
+(EXPERIENCE) Tj
+/F2 9 Tf
+1 0 0 1 44 565 Tm
+(Educatumy - Machine Learning Intern \(September 2025 - February 2026 | Hyderabad\)) Tj
+/F1 9 Tf
+1 0 0 1 44 551.5 Tm
+(- Analyzed 50K+ records using Python and SQL for machine learning and data analysis tasks.) Tj
+/F1 9 Tf
+1 0 0 1 44 538 Tm
+(- Built data preprocessing pipelines involving cleaning, transformation, and feature engineering.) Tj
+/F1 9 Tf
+1 0 0 1 44 524.5 Tm
+(- Evaluated machine learning models and supported data-driven analysis through validation.) Tj
+/F2 9 Tf
+1 0 0 1 44 511 Tm
+(Atharva Data Science Community \(ADSC\) - Technical Lead \(April 2025 - Present | Hyderabad\)) Tj
+/F1 9 Tf
+1 0 0 1 44 497.5 Tm
+(- Organized technical workshops and hackathons, supporting students during technical activities.) Tj
+/F1 9 Tf
+1 0 0 1 44 484 Tm
+(- Guided students in Data Science and ML through mentoring, doubt-solving, and project support.) Tj
+/F2 11 Tf
+1 0 0 1 44 464.5 Tm
+(PROJECTS) Tj
+/F2 9 Tf
+1 0 0 1 44 449 Tm
+(DueDiligence Pro AI \(Python, FastAPI, Google Gemini API, RAG, ChromaDB, MySQL, Docker\)) Tj
+/F1 9 Tf
+1 0 0 1 44 435.5 Tm
+(- Developed an AI-powered due diligence platform to analyze 100+ page documents using RAG and Gemini.) Tj
+/F1 9 Tf
+1 0 0 1 44 422 Tm
+(- Implemented semantic search and retrieval-augmented Q&A using Gemini embeddings and ChromaDB.) Tj
+/F1 9 Tf
+1 0 0 1 44 408.5 Tm
+(- Built FastAPI APIs with Docker and MySQL for executive summaries and AI-assisted report generation.) Tj
+/F2 9 Tf
+1 0 0 1 44 395 Tm
+(InsightForge AI \(Python, FastAPI, PostgreSQL, Scikit-learn, Docker\)) Tj
+/F1 9 Tf
+1 0 0 1 44 381.5 Tm
+(- Built an automated ETL pipeline using Python and PostgreSQL for 7,000+ customer records.) Tj
+/F1 9 Tf
+1 0 0 1 44 368 Tm
+(- Trained Logistic Regression and Random Forest models, achieving 84.03% ROC-AUC and 60.73% F1-score.) Tj
+/F1 9 Tf
+1 0 0 1 44 354.5 Tm
+(- Developed FastAPI APIs and an interactive dashboard for churn prediction and batch CSV analysis.) Tj
+/F2 9 Tf
+1 0 0 1 44 341 Tm
+(MedVision AI \(Python, PyTorch, OpenCV, Gradio, Streamlit\)) Tj
+/F1 9 Tf
+1 0 0 1 44 327.5 Tm
+(- Developed a medical imaging platform for Brain MRI, Bone Fracture, and Chest X-ray analysis.) Tj
+/F1 9 Tf
+1 0 0 1 44 314 Tm
+(- Trained EfficientNet and DenseNet models on 23K+ medical images, achieving up to 96.2% accuracy.) Tj
+/F1 9 Tf
+1 0 0 1 44 300.5 Tm
+(- Implemented Grad-CAM and integrated Gradio with automated PDF reports.) Tj
+/F2 11 Tf
+1 0 0 1 44 281 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9 Tf
+1 0 0 1 44 265.5 Tm
+(Languages: Python, SQL | Core CS: Data Structures & Algorithms, DBMS, OOP) Tj
+/F1 9 Tf
+1 0 0 1 44 252 Tm
+(Data Science & ML: Machine Learning, Feature Engineering, Statistics, Scikit-learn) Tj
+/F1 9 Tf
+1 0 0 1 44 238.5 Tm
+(Data Analytics: EDA, Data Cleaning, ETL, Pandas, NumPy, Power BI) Tj
+/F1 9 Tf
+1 0 0 1 44 225 Tm
+(AI: Generative AI, RAG | Databases: MySQL, PostgreSQL | Tools: Docker, Git, GitHub) Tj
+/F2 11 Tf
+1 0 0 1 44 205.5 Tm
+(CERTIFICATIONS) Tj
+/F1 9 Tf
+1 0 0 1 44 190 Tm
+(- AWS Cloud Practitioner Essentials) Tj
+/F1 9 Tf
+1 0 0 1 44 176.5 Tm
+(- Data Analyst Bootcamp \(SQL & Power BI\) - Udemy) Tj
+/F1 9 Tf
+1 0 0 1 44 163 Tm
+(- NPTEL - Machine Learning Using Python Programming) Tj
+/F1 9 Tf
+1 0 0 1 44 149.5 Tm
+(- Microsoft Certified: Azure AI Fundamentals \(AI-900\)) Tj
+/F1 9 Tf
+1 0 0 1 44 136 Tm
+(- NPTEL - Python for Data Science) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4851
+%%EOF
